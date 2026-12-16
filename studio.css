@@ -40,6 +40,9 @@ a { color: inherit; }
 .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 16px; }
 .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--white); }
 .logo svg { width: 34px; height: 34px; flex: none; }
+.logo img { height: 30px; width: auto; flex: none; }
+@media (max-width: 420px) { .top .logo img { height: 24px; } }
+footer.site .logo img { height: 64px; }
 .logo span { font-weight: 800; letter-spacing: -0.02em; font-size: 17px; white-space: nowrap; }
 .top nav { display: flex; align-items: center; gap: 26px; }
 .top nav a { color: rgba(255, 255, 255, 0.72); text-decoration: none; font-size: 15px; font-weight: 500; }
@@ -84,12 +87,9 @@ a { color: inherit; }
 
 /* The big yellow shape behind the hero. */
 .hero .sun {
-  position: absolute; right: -180px; top: 50%; transform: translateY(-50%);
-  width: 620px; height: 620px; border-radius: 50%;
+  position: absolute; right: -60px; top: 50%; transform: translateY(-50%);
+  width: 360px; height: 460px;
   background: var(--yellow);
-}
-.hero .sun::after {
-  content: ""; position: absolute; inset: 120px; border-radius: 50%; background: var(--black);
 }
 .hero-icons { position: absolute; right: 40px; top: 50%; transform: translateY(-50%); z-index: 2; display: grid; gap: 18px; }
 .hero-icons img {
