@@ -256,3 +256,37 @@ footer.site .legal { border-top: 1px solid rgba(255, 255, 255, 0.08); margin-top
 }
 
 footer.site a.logo { display: flex; color: var(--white); margin: 0 0 14px; }
+
+/* ---------- Document pages (Reach privacy, support) ---------- */
+.doc-hero { background: var(--black); color: var(--white); padding: 72px 0 56px; }
+.doc-hero h1 { font-size: clamp(38px, 5.4vw, 64px); line-height: 1; letter-spacing: -0.04em; font-weight: 900; margin: 22px 0 14px; }
+.doc-hero p { color: rgba(255, 255, 255, 0.7); font-size: 19px; max-width: 46ch; margin: 0; }
+.doc-app { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--yellow); font-weight: 700; font-size: 15px; }
+.doc-app img { width: 34px; height: 34px; border-radius: 9px; }
+.doc { max-width: 760px; padding: 56px 0 96px; font-size: 17px; }
+.doc h2 { font-size: 24px; letter-spacing: -0.02em; margin: 42px 0 10px; }
+.doc p, .doc li { color: #333; }
+.doc ul { padding-left: 22px; }
+.doc li { margin: 6px 0; }
+.doc a { color: var(--ink); text-decoration-color: var(--yellow-deep); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.doc .updated { color: var(--grey); font-size: 14px; margin: 0 0 18px; }
+.doc .summary, .doc .contact {
+  background: var(--white); border-radius: 20px; padding: 22px 26px; margin: 0 0 28px;
+  border-left: 5px solid var(--yellow);
+}
+.doc .summary h2 { margin-top: 0; }
+.doc .contact strong { display: block; font-size: 18px; margin-bottom: 4px; }
+.doc details { background: var(--white); border-radius: 16px; margin: 10px 0; padding: 0 22px; }
+.doc summary { cursor: pointer; font-weight: 700; padding: 18px 0; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.doc summary::-webkit-details-marker { display: none; }
+.doc summary::after { content: "+"; color: var(--grey); font-weight: 400; font-size: 22px; line-height: 1; }
+.doc details[open] summary::after { content: "–"; }
+.doc details p { margin: 0 0 18px; }
+.doc-page footer.site { padding-top: 0; }
+.doc-page footer.site .legal { margin-top: 0; }
+@media (max-width: 640px) {
+  .doc-page .top nav a { display: inline; font-size: 13px; }
+  .doc-page .top nav a:last-child { display: none; }
+  .doc-page .logo span { display: none; }
+}
+.doc-hero .wrap { max-width: 760px; }
